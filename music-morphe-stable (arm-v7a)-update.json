@@ -1,6 +1,6 @@
 {
-  "version": "v9.51.51 (patches 2.7.0.mpp)",
-  "versionCode": 112,
-  "zipUrl": "https://github.com/Zhibarie/Morphe-Magisk-Module/releases/download/stable-112/music-morphe-module-v9.51.51-arm-v7a.zip",
+  "version": "v9.51.51 (patches 2.8.0.mpp)",
+  "versionCode": 113,
+  "zipUrl": "https://github.com/Zhibarie/Morphe-Magisk-Module/releases/download/stable-113/music-morphe-module-v9.51.51-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/Zhibarie/Morphe-Magisk-Module/update/build.md"
 }
