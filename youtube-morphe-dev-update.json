@@ -1,6 +1,6 @@
 {
-  "version": "v21.50.524 (patches dev.8.mpp)",
-  "versionCode": 119,
-  "zipUrl": "https://github.com/Zhibarie/Morphe-Magisk-Module/releases/download/dev-119/youtube-morphe-dev-module-v21.50.524-all.zip",
+  "version": "v21.50.524 (patches dev.9.mpp)",
+  "versionCode": 120,
+  "zipUrl": "https://github.com/Zhibarie/Morphe-Magisk-Module/releases/download/dev-120/youtube-morphe-dev-module-v21.50.524-all.zip",
   "changelog": "https://raw.githubusercontent.com/Zhibarie/Morphe-Magisk-Module/update/build.md"
 }
